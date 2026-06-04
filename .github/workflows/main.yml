@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarjeta Garage 365</title>
+    <style>
+        /* Estilo para que se vea elegante como tu diseño */
+        .tarjeta-contenedor {
+            max-width: 450px;
+            margin: 20px auto;
+            background-color: #000000; /* Fondo negro */
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+
+        /* La imagen se vuelve un botón al pasar el mouse */
+        .tarjeta-imagen {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: transform 0.2s ease;
+        }
+
+        .tarjeta-imagen:hover {
+            transform: scale(1.02); /* Efecto de aumento */
+        }
+
+        .info {
+            color: #E0E0E0; /* Texto plateado/claro */
+            font-family: Arial, sans-serif;
+            margin-top: 15px;
+        }
+
+        /* Enlaces con estilo */
+        .info a {
+            color: #C0C0C0; /* Plateado */
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .info a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="tarjeta-contenedor">
+        <!-- Al hacer clic en la imagen, abre Google Maps -->
+        <a href="https://www.google.com/maps/search/?api=1&query=Rancho+las+trojitas+km+7.2+Carretera+libre+a+Celaya+Col+El+Pueblito+Corregidora+Qro+76900" target="_blank">
+            <img src="URL_DE_TU_IMAGEN_AQUÍ" alt="Tarjeta Garage 365" class="tarjeta-imagen">
+        </a>
+
+        <div class="info">
+            <h2>GARAGE 365</h2>
+            <p>🎨 Detallado en pintura</p>
+            <p>👤 José Alfredo Alvarez</p>
+            <!-- Enlace para llamar al teléfono -->
+            <p>📞 <a href="tel:+524428578953">+52 442 857 8953</a></p>
+            <p>📍 Ubicación: Rancho las Trojitas Km 7.2, Carretera libre a Celaya</p>
+        </div>
+    </div>
+
+</body>
+</html>
